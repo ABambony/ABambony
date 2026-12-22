@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">ABambony</title>
+  <desc id="desc">NOIVARD Studio. Rust, Win32 and WebView2. An original browser illustration in sage on graphite.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#161916"/><stop offset="1" stop-color="#232923"/>
+    </linearGradient>
+    <pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse">
+      <path d="M29 0H0V29" fill="none" stroke="#a4bea3" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="corners"><rect width="1120" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="1120" height="300" fill="url(#paper)"/>
+    <rect x="645" width="475" height="300" fill="url(#grid)"/>
+    <path d="M624 0v300" stroke="#3b453d"/>
+    <path d="M43 46h23m-11.5-11.5v23M1072 246h19m-9.5-9.5v19" stroke="#a4bea3" stroke-width="1.5"/>
+    <text x="86" y="51" font-family="monospace" font-size="16" letter-spacing="4" fill="#b6cbb4">NOIVARD STUDIO</text>
+    <text x="49" y="149" font-family="system-ui, sans-serif" font-weight="700" font-size="83" letter-spacing="-4" fill="#f3f6f1">ABambony</text>
+    <path d="M55 181h412" stroke="#4b554b"/>
+    <text x="55" y="215" font-family="monospace" font-size="17" letter-spacing="2" fill="#bec8bc">RUST / WIN32 / WEBVIEW2</text>
+    <path d="M665 233h80m239-172h94m-378 171v19h-19m377-162h19V70" fill="none" stroke="#697b69" stroke-width="1.5"/>
+    <rect x="716" y="51" width="314" height="186" rx="19" fill="#181c19" stroke="#8ea18d" stroke-width="1.5"/>
+    <path d="M716 96h314" stroke="#566557"/>
+    <rect x="734" y="66" width="112" height="29" rx="8" fill="#354037"/>
+    <path d="m747 80 4-4 4 4-4 4z" fill="none" stroke="#a7c0a6" stroke-width="1.5"/>
+    <path d="M763 80h50m157 1h8m11 4v-8h8v8z" fill="none" stroke="#98aa98" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M1010 78l6 6m0-6-6 6" stroke="#98aa98" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="732" y="107" width="282" height="23" rx="11.5" fill="#29302b"/>
+    <circle cx="746" cy="118" r="3.7" fill="none" stroke="#a9bda7" stroke-width="1.3"/>
+    <path d="m749 121 2 2m9-5h93" stroke="#a9bda7" stroke-width="1.3" stroke-linecap="round"/>
+    <rect x="733" y="145" width="280" height="74" rx="12" fill="#a9bfa6"/>
+    <path d="M743 200c39-9 63-28 104-35 31-5 50 5 65 16 23 17 51 18 90-18m-254 43c41-8 64-21 97-25 40-5 57 12 73 19 21 9 43 8 75-5" fill="none" stroke="#384b3a" stroke-opacity=".65" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="938" cy="170" r="9" fill="#e9f0e7"/>
+    <text x="716" y="264" font-family="monospace" font-size="13" letter-spacing="3" fill="#b6cbb4">01 / NOIVARD BROWSER</text>
+  </g>
+  <rect x=".75" y=".75" width="1118.5" height="298.5" rx="23.25" fill="none" stroke="#4c594e" stroke-width="1.5"/>
+</svg>
